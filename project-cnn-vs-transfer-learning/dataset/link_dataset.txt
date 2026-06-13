@@ -1,0 +1,9 @@
+Sumber Dataset Eksperimen Deep Learning:
+
+1. Dataset CNN from Scratch (Sub-kelas Kucing & Anjing disaring dari CIFAR-10):
+   https://www.cs.toronto.edu/~kriz/cifar.html
+   (Diunduh secara otomatis melalui fungsi pustaka tf.keras.datasets.cifar10)
+
+2. Dataset Transfer Learning MobileNetV2 (Cats vs Dogs):
+   https://www.kaggle.com/c/dogs-vs-cats/data
+   (Diakses menggunakan pustaka TensorFlow Datasets / Keras Cache)
